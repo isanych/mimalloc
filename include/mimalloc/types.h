@@ -171,8 +171,6 @@ terms of the MIT license. A copy of the license can be found in the file
 #if MI_BIN_HUGE != 73U
 #error "mimalloc internal: expecting 73 bins"
 #endif
-#define MI_BIN_FULL  (MI_BIN_HUGE+1)
-#define MI_BIN_COUNT (MI_BIN_FULL+1)
 
 // We never allocate more than PTRDIFF_MAX (see also <https://sourceware.org/ml/libc-announce/2019/msg00001.html>)
 #define MI_MAX_ALLOC_SIZE        PTRDIFF_MAX

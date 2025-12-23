@@ -81,6 +81,8 @@ typedef enum mi_chunkbin_e {
 #define MI_BIN_HUGE             (73U)   // see types.h
 #define MI_STAT_COUNT(stat)     mi_stat_count_t stat;
 #define MI_STAT_COUNTER(stat)   mi_stat_counter_t stat;
+#define MI_BIN_FULL  (MI_BIN_HUGE+1)
+#define MI_BIN_COUNT (MI_BIN_FULL+1)
 
 typedef struct mi_stats_s
 {
